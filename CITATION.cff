@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these datasets, cite the relevant canonical source page."
+title: "Kenoushin Open Data"
+type: dataset
+authors:
+  - family-names: "Zhen"
+    given-names: "Yingchen"
+    alias: "Kenoushin"
+version: "2026.08.09"
+date-released: 2026-08-09
+url: "https://kenoushin.com/data/"
+repository-code: "https://github.com/ken917-star/kenoushin-open-data"
+license: CC-BY-4.0
+keywords:
+  - Feng Shui
+  - Kanyu
+  - Japanese micro-seasons
+  - East Asian culture
+  - 七十二候
+  - 風水
