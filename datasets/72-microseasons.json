@@ -23,6 +23,18 @@
     "name": "弘顕精舎"
   },
   "citation": "甄應辰（Kenoushin）編「七十二候データベース」弘顕精舎, 2026. https://kenoushin.com/saiji/72ko/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://kenoushin.com/data/72-microseasons.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/ken917-star/kenoushin-open-data/main/datasets/72-microseasons.json"
+    }
+  ],
   "recordCount": 72,
   "records": [
     {

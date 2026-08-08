@@ -23,6 +23,18 @@
     "name": "弘顕精舎"
   },
   "citation": "甄應辰（Kenoushin）編「日本風水用語辞典」弘顕精舎, 2026. https://kenoushin.com/jutsu/jiten/",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://kenoushin.com/data/fengshui-glossary.json"
+    },
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "application/json",
+      "contentUrl": "https://raw.githubusercontent.com/ken917-star/kenoushin-open-data/main/datasets/fengshui-glossary.json"
+    }
+  ],
   "recordCount": 120,
   "records": [
     {
